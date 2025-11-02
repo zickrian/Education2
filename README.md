@@ -19,7 +19,11 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Mobile-First Design** - Optimized for 428px and below
 - ✅ **Smooth Animations** - Hover effects and transitions
 
-### ✨ New in v3.7.1
+### ✨ New in v3.7.2
+- ✅ **Removed Topic Short Codes** - Deleted abbreviations (PU, PPU, PBM, etc.) from Soal page titles
+- ✅ **Improved Icon Alignment** - Topic icons now vertically centered within cards for better visual balance
+
+### ✨ Previous Updates (v3.7.1)
 - ✅ **Transparent NEW Badge** - Changed "NEW" label background from light green to transparent
 
 ### ✨ Previous Updates (v3.7.0)
@@ -173,7 +177,9 @@ The app features a simplified 3-item bottom navigation:
 
 ### TopicCard
 - **Vertical rectangular layout** - Full-width cards stacked vertically
+- **Center-left aligned icons** - Icons vertically centered with content
 - **Icon + Content** - 56px icon on left, title and description on right
+- **Clean titles** - No abbreviations (e.g., "Penalaran Umum" instead of "Penalaran Umum (PU)")
 - **Indonesian descriptions** - Complete UTBK topic explanations
 - **Colored backgrounds** - Each icon has a tinted background
 - **Responsive design** - Adapts to mobile screens (48px icons)

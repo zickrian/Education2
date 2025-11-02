@@ -62,50 +62,50 @@ function App() {
       icon: 'user',
       iconColor: colors.primary.teal,
       iconBackground: colors.background.cardTinted.blue,
-      title: 'Penalaran Umum (PU)',
+      title: 'Penalaran Umum',
       description: 'Mengukur kemampuan bernalar induktif-deduktif dan memecahkan masalah berbasis informasi singkat secara logis.'
     },
     {
       icon: 'users',
       iconColor: colors.secondary.orange,
       iconBackground: colors.background.cardTinted.yellow,
-      title: 'Pengetahuan & Pemahaman Umum (PPU)',
+      title: 'Pengetahuan & Pemahaman Umum',
       description: 'Menilai pemahaman inti teks, makna kata/frasa, dan hubungan antar paragraf dari berbagai bidang.'
     },
     {
       icon: 'bulb',
       iconColor: colors.secondary.yellow,
       iconBackground: colors.background.cardTinted.yellow,
-      title: 'Pemahaman Bacaan & Menulis (PBM)',
+      title: 'Pemahaman Bacaan & Menulis',
       description: 'Menguji pemahaman struktur bacaan, kaidah PUEBI, kalimat efektif, kohesi, dan koherensi.'
     },
     {
       icon: 'star',
       iconColor: colors.secondary.pink,
       iconBackground: colors.background.cardTinted.pink,
-      title: 'Pengetahuan Kuantitatif (PK)',
+      title: 'Pengetahuan Kuantitatif',
       description: 'Menilai penguasaan matematika dasar untuk penalaran numerik dan penyelesaian soal kontekstual.'
     },
     {
       icon: 'book',
       iconColor: colors.secondary.green,
       iconBackground: colors.background.cardTinted.green,
-      title: 'Literasi Bahasa Indonesia (LBI)',
+      title: 'Literasi Bahasa Indonesia',
       description: 'Mengukur kemampuan memahami, menggunakan, mengevaluasi, dan merefleksikan teks berbahasa Indonesia.'
     },
     {
       icon: 'books',
       iconColor: colors.primary.darkTeal,
       iconBackground: colors.background.cardTinted.blue,
-      title: 'Literasi Bahasa Inggris (LBE)',
+      title: 'Literasi Bahasa Inggris',
       description: 'Menilai pemahaman esensi bacaan dan kemampuan menganalisis argumen dalam teks bahasa Inggris.'
     },
     {
       icon: 'graduation',
       iconColor: colors.secondary.orange,
       iconBackground: colors.background.cardTinted.yellow,
-      title: 'Penalaran Matematika (PM)',
-      description: 'Menguji penerapan konsep, prosedur, dan fakta matematika untuk memecahkan masalah kontekstual.'
+      title: 'Penalaran Matematika',
+      description: 'Menguji penerapan konsek, prosedur, dan fakta matematika untuk memecahkan masalah kontekstual.'
     }
   ];
 

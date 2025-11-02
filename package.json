@@ -1,7 +1,7 @@
 {
   "name": "educational-app",
-  "version": "3.7.1",
-  "description": "Modern educational learning platform - UTBK tryout with transparent NEW badges",
+  "version": "3.7.2",
+  "description": "Modern educational learning platform - UTBK tryout with clean topic titles",
   "main": "src/index.js",
   "scripts": {
     "start": "react-scripts start",

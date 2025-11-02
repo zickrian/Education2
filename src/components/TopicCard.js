@@ -9,6 +9,7 @@ const Card = styled.div`
   padding: ${spacing.xl};
   box-shadow: ${shadows.sm};
   display: flex;
+  align-items: center;
   gap: ${spacing.lg};
   cursor: pointer;
   transition: all 200ms ease;
@@ -37,6 +38,7 @@ const IconContainer = styled.div`
   justify-content: center;
   border-radius: ${borderRadius.lg};
   background: ${props => props.background || colors.background.cardTinted.blue};
+  flex-shrink: 0;
   
   @media (max-width: 428px) {
     width: 48px;
