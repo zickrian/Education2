@@ -44,6 +44,7 @@ function App() {
   const [activeTab, setActiveTab] = useState(0);
   const [showRecommendations, setShowRecommendations] = useState(false);
   const [selectedTryout, setSelectedTryout] = useState(null);
+  const [showStats, setShowStats] = useState(false);
 
   // UTBK Topics - 7 specific categories (for home page grid)
   const categories = [
@@ -113,6 +114,14 @@ function App() {
     setActiveTab(index);
     setShowRecommendations(false);
     setSelectedTryout(null);
+    
+    // Middle button (index 1) navigates to Stats page
+    if (index === 1) {
+      setShowStats(true);
+    } else {
+      setShowStats(false);
+    }
+    
     console.log('Navigation changed to:', item.label);
   };
 
@@ -135,20 +144,27 @@ function App() {
   return (
     <AppContainer>
       <StatusBar
-        showBackButton={showRecommendations || selectedTryout}
+        showBackButton={showRecommendations || selectedTryout || showStats || activeTab === 2}
         onBackClick={() => {
           if (selectedTryout) {
             handleBackFromTryout();
           } else if (showRecommendations) {
             setShowRecommendations(false);
+          } else if (showStats) {
+            setShowStats(false);
+            setActiveTab(0);
+          } else if (activeTab === 2) {
+            setActiveTab(0);
           }
         }}
         title={
           selectedTryout 
             ? `Tryout ${selectedTryout}` 
             : showRecommendations 
-              ? 'Tryout' 
-              : (activeTab === 0 ? '' : activeTab === 1 ? 'Soal' : 'Settings')
+              ? 'Tryout'
+              : showStats
+                ? 'Stats'
+                : (activeTab === 0 ? '' : activeTab === 2 ? 'Soal' : 'Settings')
         }
       />
 
@@ -162,6 +178,30 @@ function App() {
               onStart={handleStartTryout}
             />
           </Section>
+        ) : showStats ? (
+          <>
+            <Section>
+              <StatCard
+                title="Kamu Telah Mengerjakan"
+                mainValue="1 dari 10"
+                subValue="TO UTBK"
+                percentage="10%"
+              />
+            </Section>
+
+            <Section>
+              <ContentCard
+                statusBadge="REMINDER"
+                statusBadgeColor={colors.secondary.orange}
+                title="Complete Your Daily Lesson"
+                description="Practice today to improve your skills and reach your learning goals"
+                dismissible={true}
+                background={colors.background.cardTinted.yellow}
+                onClick={() => console.log('Content card clicked')}
+                onDismiss={() => console.log('Daily lesson dismissed')}
+              />
+            </Section>
+          </>
         ) : showRecommendations ? (
           <>
             <Section>
@@ -214,7 +254,7 @@ function App() {
               <CategorySelector
                 title="Explore Soal"
                 categories={categories.slice(0, 3)}
-                onViewAll={() => setActiveTab(1)}
+                onViewAll={() => setActiveTab(2)}
                 onCategoryClick={(cat) => console.log('Category:', cat.label)}
               />
             </Section>
@@ -249,7 +289,7 @@ function App() {
           </>
         )}
 
-        {activeTab === 1 && (
+        {activeTab === 2 && (
           <>
             <Section>
               <SectionTitle>All Soal</SectionTitle>
@@ -270,7 +310,7 @@ function App() {
           </>
         )}
 
-        {activeTab === 2 && (
+        {activeTab === 3 && (
           <>
             <Section>
               <SectionTitle>Settings</SectionTitle>

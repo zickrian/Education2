@@ -8,9 +8,10 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Indonesian Localization** - Learning progress in Bahasa Indonesia
 - ✅ **UTBK Tryout Focus** - Practice tests with question counts and duration
 - ✅ **Progress Tracking** - "1 dari 10 TO UTBK" format with split metrics
+- ✅ **Stats Page** - Dedicated page for learning statistics and reminders
 - ✅ **Topic Exploration** - Icon-based category grid (no background rectangles)
 - ✅ **Dismissible Reminders** - Daily lesson cards with smooth animations
-- ✅ **Clean Navigation** - 3-item bottom nav (Home, Topics, Settings)
+- ✅ **Clean Navigation** - 3-item bottom nav (Home, Stats, Soal)
 
 ### 🎨 Design System
 - ✅ **Blue Color Palette** - Modern #109bfe primary color
@@ -19,7 +20,13 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Mobile-First Design** - Optimized for 428px and below
 - ✅ **Smooth Animations** - Hover effects and transitions
 
-### ✨ New in v3.7.2
+### ✨ New in v3.8.0
+- ✅ **New Stats Page** - Dedicated page for learning statistics and progress tracking
+- ✅ **Updated Navigation** - Middle navbar button now navigates to Stats page (Home, Stats, Soal)
+- ✅ **Back Button on Soal Page** - Added back navigation to Soal page for better UX
+- ✅ **Reorganized Content** - Moved StatCard and daily reminder to Stats page
+
+### ✨ Previous Updates (v3.7.2)
 - ✅ **Removed Topic Short Codes** - Deleted abbreviations (PU, PPU, PBM, etc.) from Soal page titles
 - ✅ **Improved Icon Alignment** - Topic icons now vertically centered within cards for better visual balance
 
@@ -114,9 +121,9 @@ npm run build
 
 The app features a simplified 3-item bottom navigation:
 
-1. **Home** - Main dashboard with learning content and tryout recommendations
-2. **Soal** - Browse all available UTBK topics and categories
-3. **Settings** - App settings and preferences
+1. **Home** - Main dashboard with topic exploration and tryout recommendations
+2. **Stats** - Learning statistics, progress tracking, and daily reminders
+3. **Soal** - Browse all available UTBK topics and categories (with back button)
 
 ### Special Pages (No Bottom Navigation)
 - **All Tryout Page** - Lists all available tryouts (navbar hidden)
@@ -213,8 +220,8 @@ The app features a simplified 3-item bottom navigation:
 - **White background** - Clean white navbar (changed from teal)
 - **Blue active state** - Active icons show #109bfe blue
 - **Gray inactive state** - Inactive icons show medium gray
-- 3 navigation items (Home, Soal, Settings)
-- **Renamed "Topics" to "Soal"** (Indonesian for questions/problems)
+- **3 navigation items**: Home (fi-rr-home), Stats (fi-rr-target), Soal (fi-rr-books)
+- **Stats page navigation** - Middle button navigates to dedicated Stats page
 - Light blue background on active items (rgba(16, 155, 254, 0.1))
 - Icon-based with accessibility labels
 - Fixed position at bottom
