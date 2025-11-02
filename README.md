@@ -8,10 +8,10 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Indonesian Localization** - Learning progress in Bahasa Indonesia
 - ✅ **UTBK Tryout Focus** - Practice tests with question counts and duration
 - ✅ **Progress Tracking** - "1 dari 10 TO UTBK" format with split metrics
-- ✅ **Stats Page** - Dedicated page for learning statistics and reminders
-- ✅ **Topic Exploration** - Icon-based category grid (no background rectangles)
-- ✅ **Dismissible Reminders** - Daily lesson cards with smooth animations
-- ✅ **Clean Navigation** - 3-item bottom nav (Home, Stats, Soal)
+- ✅ **Score Tracking** - Highest score (600) and target score (800) display
+- ✅ **Settings & Stats Pages** - Unified pages for learning statistics
+- ✅ **Topic Exploration** - Browse all UTBK topics (Soal page)
+- ✅ **Clean Navigation** - 3-item bottom nav (Settings, Stats, Soal)
 
 ### 🎨 Design System
 - ✅ **Blue Color Palette** - Modern #109bfe primary color
@@ -20,7 +20,14 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Mobile-First Design** - Optimized for 428px and below
 - ✅ **Smooth Animations** - Hover effects and transitions
 
-### ✨ New in v3.8.0
+### ✨ New in v3.9.0
+- ✅ **Redesigned Navigation** - Updated navbar to Settings, Stats, Soal (left to right)
+- ✅ **Score Cards** - Added "Skor Tertinggi" (600) and "Skor Target" (800) grids
+- ✅ **Unified Settings & Stats** - Both pages show progress tracking and score cards
+- ✅ **Removed Back Buttons** - Cleaner navigation on Settings and Stats pages
+- ✅ **Removed Reminders** - Simplified pages to focus on statistics
+
+### ✨ Previous Updates (v3.8.0)
 - ✅ **New Stats Page** - Dedicated page for learning statistics and progress tracking
 - ✅ **Updated Navigation** - Middle navbar button now navigates to Stats page (Home, Stats, Soal)
 - ✅ **Back Button on Soal Page** - Added back navigation to Soal page for better UX
@@ -121,9 +128,9 @@ npm run build
 
 The app features a simplified 3-item bottom navigation:
 
-1. **Home** - Main dashboard with topic exploration and tryout recommendations
-2. **Stats** - Learning statistics, progress tracking, and daily reminders
-3. **Soal** - Browse all available UTBK topics and categories (with back button)
+1. **Settings** - Learning statistics, progress tracking, and score cards
+2. **Stats** - Learning statistics, progress tracking, and score cards (same as Settings)
+3. **Soal** - Browse all available UTBK topics and categories
 
 ### Special Pages (No Bottom Navigation)
 - **All Tryout Page** - Lists all available tryouts (navbar hidden)
@@ -149,6 +156,15 @@ The app features a simplified 3-item bottom navigation:
 - Percentage with checkmark icon
 - Responsive sizing (40px/20px on mobile, 36px/18px on small screens)
 - Vertical layout optimized for mobile
+
+### ScoreCard (NEW)
+- **Square card design** - 1:1 aspect ratio with centered content
+- **Two variants**: "Skor Tertinggi" (600) and "Skor Target" (800)
+- **Large score display** - 48px extrabold font (42px on mobile, 38px on small screens)
+- **Label above score** - 14px semibold gray text
+- **Responsive grid** - 2 columns with 16px gap (12px on mobile)
+- Clean white background with shadow
+- Used on Settings and Stats pages
 
 ### CategorySelector
 - **Square grid layout** (3 columns, 1:1 aspect ratio)
@@ -220,8 +236,7 @@ The app features a simplified 3-item bottom navigation:
 - **White background** - Clean white navbar (changed from teal)
 - **Blue active state** - Active icons show #109bfe blue
 - **Gray inactive state** - Inactive icons show medium gray
-- **3 navigation items**: Home (fi-rr-home), Stats (fi-rr-target), Soal (fi-rr-books)
-- **Stats page navigation** - Middle button navigates to dedicated Stats page
+- **3 navigation items**: Settings (fi-rr-settings), Stats (fi-rr-target), Soal (fi-rr-books)
 - Light blue background on active items (rgba(16, 155, 254, 0.1))
 - Icon-based with accessibility labels
 - Fixed position at bottom

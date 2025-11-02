@@ -10,6 +10,7 @@ import TryoutCard from './components/TryoutCard';
 import TopicCard from './components/TopicCard';
 import RecommendationsSection from './components/RecommendationsSection';
 import TryoutDetail from './components/TryoutDetail';
+import ScoreCard from './components/ScoreCard';
 
 const AppContainer = styled.div`
   min-height: 100vh;
@@ -40,11 +41,20 @@ const TopicList = styled.div`
   gap: ${spacing.md};
 `;
 
+const ScoreGrid = styled.div`
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: ${spacing.lg};
+  
+  @media (max-width: 428px) {
+    gap: ${spacing.md};
+  }
+`;
+
 function App() {
   const [activeTab, setActiveTab] = useState(0);
   const [showRecommendations, setShowRecommendations] = useState(false);
   const [selectedTryout, setSelectedTryout] = useState(null);
-  const [showStats, setShowStats] = useState(false);
 
   // UTBK Topics - 7 specific categories (for home page grid)
   const categories = [
@@ -115,13 +125,6 @@ function App() {
     setShowRecommendations(false);
     setSelectedTryout(null);
     
-    // Middle button (index 1) navigates to Stats page
-    if (index === 1) {
-      setShowStats(true);
-    } else {
-      setShowStats(false);
-    }
-    
     console.log('Navigation changed to:', item.label);
   };
 
@@ -144,17 +147,12 @@ function App() {
   return (
     <AppContainer>
       <StatusBar
-        showBackButton={showRecommendations || selectedTryout || showStats || activeTab === 2}
+        showBackButton={showRecommendations || selectedTryout}
         onBackClick={() => {
           if (selectedTryout) {
             handleBackFromTryout();
           } else if (showRecommendations) {
             setShowRecommendations(false);
-          } else if (showStats) {
-            setShowStats(false);
-            setActiveTab(0);
-          } else if (activeTab === 2) {
-            setActiveTab(0);
           }
         }}
         title={
@@ -162,9 +160,13 @@ function App() {
             ? `Tryout ${selectedTryout}` 
             : showRecommendations 
               ? 'Tryout'
-              : showStats
-                ? 'Stats'
-                : (activeTab === 0 ? '' : activeTab === 2 ? 'Soal' : 'Settings')
+              : activeTab === 0
+                ? 'Settings'
+                : activeTab === 1
+                  ? 'Stats'
+                  : activeTab === 2
+                    ? 'Soal'
+                    : ''
         }
       />
 
@@ -178,30 +180,6 @@ function App() {
               onStart={handleStartTryout}
             />
           </Section>
-        ) : showStats ? (
-          <>
-            <Section>
-              <StatCard
-                title="Kamu Telah Mengerjakan"
-                mainValue="1 dari 10"
-                subValue="TO UTBK"
-                percentage="10%"
-              />
-            </Section>
-
-            <Section>
-              <ContentCard
-                statusBadge="REMINDER"
-                statusBadgeColor={colors.secondary.orange}
-                title="Complete Your Daily Lesson"
-                description="Practice today to improve your skills and reach your learning goals"
-                dismissible={true}
-                background={colors.background.cardTinted.yellow}
-                onClick={() => console.log('Content card clicked')}
-                onDismiss={() => console.log('Daily lesson dismissed')}
-              />
-            </Section>
-          </>
         ) : showRecommendations ? (
           <>
             <Section>
@@ -226,7 +204,7 @@ function App() {
               </TopicList>
             </Section>
           </>
-        ) : activeTab === 0 && (
+        ) : activeTab === 0 ? (
           <>
             <Section>
               <StatCard
@@ -238,56 +216,31 @@ function App() {
             </Section>
 
             <Section>
-              <ContentCard
-                statusBadge="REMINDER"
-                statusBadgeColor={colors.secondary.orange}
-                title="Complete Your Daily Lesson"
-                description="Practice today to improve your skills and reach your learning goals"
-                dismissible={true}
-                background={colors.background.cardTinted.yellow}
-                onClick={() => console.log('Content card clicked')}
-                onDismiss={() => console.log('Daily lesson dismissed')}
-              />
-            </Section>
-
-            <Section>
-              <CategorySelector
-                title="Explore Soal"
-                categories={categories.slice(0, 3)}
-                onViewAll={() => setActiveTab(2)}
-                onCategoryClick={(cat) => console.log('Category:', cat.label)}
-              />
-            </Section>
-
-            <Section>
-              <RecommendationsSection 
-                title="Tryout"
-                totalCount={2}
-                onViewAll={() => setShowRecommendations(true)}
-              >
-                <TryoutCard
-                  number={2}
-                  questions={160}
-                  duration={195}
-                  isNew={true}
-                  background={colors.background.cardDefault}
-                  onClick={() => handleTryoutClick(2)}
-                />
-              </RecommendationsSection>
-            </Section>
-
-            <Section style={{ marginTop: spacing.lg }}>
-              <TryoutCard
-                number={1}
-                questions={160}
-                duration={195}
-                isNew={true}
-                background={colors.background.cardDefault}
-                onClick={() => handleTryoutClick(1)}
-              />
+              <ScoreGrid>
+                <ScoreCard label="Skor Tertinggi" score={600} />
+                <ScoreCard label="Skor Target" score={800} />
+              </ScoreGrid>
             </Section>
           </>
-        )}
+        ) : activeTab === 1 ? (
+          <>
+            <Section>
+              <StatCard
+                title="Kamu Telah Mengerjakan"
+                mainValue="1 dari 10"
+                subValue="TO UTBK"
+                percentage="10%"
+              />
+            </Section>
+
+            <Section>
+              <ScoreGrid>
+                <ScoreCard label="Skor Tertinggi" score={600} />
+                <ScoreCard label="Skor Target" score={800} />
+              </ScoreGrid>
+            </Section>
+          </>
+        ) : null}
 
         {activeTab === 2 && (
           <>
@@ -310,19 +263,6 @@ function App() {
           </>
         )}
 
-        {activeTab === 3 && (
-          <>
-            <Section>
-              <SectionTitle>Settings</SectionTitle>
-              <ContentCard
-                title="Account Settings"
-                description="Manage your profile and preferences"
-                background={colors.background.cardDefault}
-                onClick={() => console.log('Settings clicked')}
-              />
-            </Section>
-          </>
-        )}
       </ContentContainer>
 
       {showBottomNav && (
