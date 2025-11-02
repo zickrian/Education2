@@ -10,7 +10,7 @@ const NavContainer = styled.nav`
   right: 0;
   width: 100%;
   height: 70px;
-  background: ${colors.primary.darkTeal};
+  background: ${colors.neutrals.white};
   box-shadow: ${shadows.navShadow};
   display: flex;
   align-items: center;
@@ -20,7 +20,7 @@ const NavContainer = styled.nav`
 `;
 
 const NavItem = styled.button`
-  background: ${props => props.active ? 'rgba(255, 255, 255, 0.15)' : 'transparent'};
+  background: ${props => props.active ? 'rgba(16, 155, 254, 0.1)' : 'transparent'};
   border: none;
   border-radius: 50%;
   padding: 12px;
@@ -34,7 +34,7 @@ const NavItem = styled.button`
   position: relative;
   
   &:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(16, 155, 254, 0.05);
   }
   
   &:active {
@@ -88,7 +88,7 @@ export const BottomNavigation = ({
           <Icon 
             name={item.icon} 
             size="24px" 
-            color={active === index ? colors.neutrals.white : 'rgba(255, 255, 255, 0.6)'}
+            color={active === index ? colors.primary.teal : colors.neutrals.mediumGray}
           />
           <VisuallyHidden>{item.label}</VisuallyHidden>
         </NavItem>

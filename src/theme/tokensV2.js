@@ -5,8 +5,8 @@
 
 export const colors = {
   primary: {
-    teal: '#4A9B9F',
-    darkTeal: '#3D7B7E',
+    teal: '#109bfe',
+    darkTeal: '#109bfe',
   },
   secondary: {
     orange: '#F4A460',
@@ -35,7 +35,7 @@ export const colors = {
     },
   },
   accents: {
-    success: '#4CAF50',
+    success: '#109bfe',
     warning: '#FF9800',
     info: '#2196F3',
     streak: '#FF6B35',

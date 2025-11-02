@@ -13,13 +13,19 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Clean Navigation** - 3-item bottom nav (Home, Topics, Settings)
 
 ### 🎨 Design System
-- ✅ **Teal Color Palette** - Professional #4A9B9F primary color
+- ✅ **Blue Color Palette** - Modern #109bfe primary color
 - ✅ **SF Pro Display Typography** - Apple's modern typeface
 - ✅ **Flaticon Uicons** - Professional icons throughout (no emojis)
 - ✅ **Mobile-First Design** - Optimized for 428px and below
 - ✅ **Smooth Animations** - Hover effects and transitions
 
-### ✨ New in v3.6.1
+### ✨ New in v3.7.0
+- ✅ **White Navigation Bar** - Changed bottom navbar from teal to white background
+- ✅ **Blue Brand Color** - Updated primary color from teal (#4A9B9F) to blue (#109bfe)
+- ✅ **Replaced Success Color** - Changed success accent from green (#4CAF50) to blue (#109bfe)
+- ✅ **Updated Icon Colors** - Active icons now show blue, inactive icons show gray
+
+### ✨ Previous Updates (v3.6.1)
 - ✅ **Removed Soal Count** - Deleted the '7' number indicator from "Explore Soal" section
 - ✅ **Added Tryout Count** - Display '2' number indicator next to "Tryout" section on home page
 
@@ -195,11 +201,15 @@ The app features a simplified 3-item bottom navigation:
 - Hover effects and click handlers
 
 ### BottomNavigation
+- **White background** - Clean white navbar (changed from teal)
+- **Blue active state** - Active icons show #109bfe blue
+- **Gray inactive state** - Inactive icons show medium gray
 - 3 navigation items (Home, Soal, Settings)
 - **Renamed "Topics" to "Soal"** (Indonesian for questions/problems)
-- Active state styling (teal color)
-- Icon-based with labels
+- Light blue background on active items (rgba(16, 155, 254, 0.1))
+- Icon-based with accessibility labels
 - Fixed position at bottom
+- Smooth transitions and hover effects
 
 ### Icon
 - Wrapper for Flaticon Uicons
