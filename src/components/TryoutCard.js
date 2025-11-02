@@ -29,7 +29,7 @@ const StatusBadge = styled.span`
   font-size: 11px;
   font-weight: ${typography.fontWeight.semibold};
   color: ${colors.accents.success};
-  background: rgba(76, 175, 80, 0.1);
+  background: transparent;
   border: 1px solid ${colors.accents.success};
   padding: 4px 10px;
   border-radius: ${borderRadius.md};

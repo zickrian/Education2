@@ -19,7 +19,10 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Mobile-First Design** - Optimized for 428px and below
 - ✅ **Smooth Animations** - Hover effects and transitions
 
-### ✨ New in v3.7.0
+### ✨ New in v3.7.1
+- ✅ **Transparent NEW Badge** - Changed "NEW" label background from light green to transparent
+
+### ✨ Previous Updates (v3.7.0)
 - ✅ **White Navigation Bar** - Changed bottom navbar from teal to white background
 - ✅ **Blue Brand Color** - Updated primary color from teal (#4A9B9F) to blue (#109bfe)
 - ✅ **Replaced Success Color** - Changed success accent from green (#4CAF50) to blue (#109bfe)
@@ -190,7 +193,7 @@ The app features a simplified 3-item bottom navigation:
 - Click handlers for navigation
 
 ### TryoutCard
-- **NEW status badge** (green with border)
+- **NEW status badge** - Transparent background with blue border (#109bfe)
 - Tryout number title (e.g., "Tryout 1", "Tryout 2")
 - **Inline metadata layout**:
   - Edit icon (fi-rr-edit) + "160 question"

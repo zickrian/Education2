@@ -1,7 +1,7 @@
 {
   "name": "educational-app",
-  "version": "3.7.0",
-  "description": "Modern educational learning platform - UTBK tryout with blue brand color and white navbar",
+  "version": "3.7.1",
+  "description": "Modern educational learning platform - UTBK tryout with transparent NEW badges",
   "main": "src/index.js",
   "scripts": {
     "start": "react-scripts start",
