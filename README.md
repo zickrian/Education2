@@ -8,10 +8,10 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Indonesian Localization** - Learning progress in Bahasa Indonesia
 - ✅ **UTBK Tryout Focus** - Practice tests with question counts and duration
 - ✅ **Progress Tracking** - "1 dari 10 TO UTBK" format with split metrics
-- ✅ **Score Tracking** - Highest score (600) and target score (800) display
-- ✅ **Settings & Stats Pages** - Unified pages for learning statistics
-- ✅ **Topic Exploration** - Browse all UTBK topics (Soal page)
-- ✅ **Clean Navigation** - 3-item bottom nav (Settings, Stats, Soal)
+- ✅ **Stats Page** - Dedicated page for learning statistics and reminders
+- ✅ **Topic Exploration** - Icon-based category grid (no background rectangles)
+- ✅ **Dismissible Reminders** - Daily lesson cards with smooth animations
+- ✅ **Clean Navigation** - 3-item bottom nav (Home, Stats, Settings)
 
 ### 🎨 Design System
 - ✅ **Blue Color Palette** - Modern #109bfe primary color
@@ -21,11 +21,11 @@ Modern educational learning platform focused on UTBK preparation - Simplified an
 - ✅ **Smooth Animations** - Hover effects and transitions
 
 ### ✨ New in v3.9.0
-- ✅ **Redesigned Navigation** - Updated navbar to Settings, Stats, Soal (left to right)
-- ✅ **Score Cards** - Added "Skor Tertinggi" (600) and "Skor Target" (800) grids
-- ✅ **Unified Settings & Stats** - Both pages show progress tracking and score cards
-- ✅ **Removed Back Buttons** - Cleaner navigation on Settings and Stats pages
-- ✅ **Removed Reminders** - Simplified pages to focus on statistics
+- ✅ **Redesigned Navigation** - Updated navbar to Home, Stats, Settings (left to right)
+- ✅ **Score Cards** - Added "Skor Tertinggi" (600) and "Skor Target" (800) on Stats page
+- ✅ **Simplified Stats Page** - Shows only score tracking, removed progress card and reminders
+- ✅ **Dedicated Settings Page** - New page for account settings with 4 options
+- ✅ **No Back Buttons** - Cleaner navigation on Stats and Settings pages
 
 ### ✨ Previous Updates (v3.8.0)
 - ✅ **New Stats Page** - Dedicated page for learning statistics and progress tracking
@@ -128,9 +128,12 @@ npm run build
 
 The app features a simplified 3-item bottom navigation:
 
-1. **Settings** - Learning statistics, progress tracking, and score cards
-2. **Stats** - Learning statistics, progress tracking, and score cards (same as Settings)
-3. **Soal** - Browse all available UTBK topics and categories
+1. **Home** - Main dashboard with progress tracking, topic exploration, and tryout recommendations
+2. **Stats** - Score tracking with "Skor Tertinggi" and "Skor Target" cards
+3. **Settings** - Account settings and preferences management
+
+### Additional Pages (Not in Navbar)
+- **Soal Page** - Browse all available UTBK topics (accessed via "View All" in Explore Soal, has back button)
 
 ### Special Pages (No Bottom Navigation)
 - **All Tryout Page** - Lists all available tryouts (navbar hidden)
@@ -156,15 +159,6 @@ The app features a simplified 3-item bottom navigation:
 - Percentage with checkmark icon
 - Responsive sizing (40px/20px on mobile, 36px/18px on small screens)
 - Vertical layout optimized for mobile
-
-### ScoreCard (NEW)
-- **Square card design** - 1:1 aspect ratio with centered content
-- **Two variants**: "Skor Tertinggi" (600) and "Skor Target" (800)
-- **Large score display** - 48px extrabold font (42px on mobile, 38px on small screens)
-- **Label above score** - 14px semibold gray text
-- **Responsive grid** - 2 columns with 16px gap (12px on mobile)
-- Clean white background with shadow
-- Used on Settings and Stats pages
 
 ### CategorySelector
 - **Square grid layout** (3 columns, 1:1 aspect ratio)
@@ -236,11 +230,21 @@ The app features a simplified 3-item bottom navigation:
 - **White background** - Clean white navbar (changed from teal)
 - **Blue active state** - Active icons show #109bfe blue
 - **Gray inactive state** - Inactive icons show medium gray
-- **3 navigation items**: Settings (fi-rr-settings), Stats (fi-rr-target), Soal (fi-rr-books)
+- **3 navigation items**: Home (fi-rr-home), Stats (fi-rr-target), Settings (fi-rr-settings)
+- **Stats page navigation** - Middle button navigates to score tracking page
+- **Settings page navigation** - Right button navigates to account settings
 - Light blue background on active items (rgba(16, 155, 254, 0.1))
 - Icon-based with accessibility labels
 - Fixed position at bottom
 - Smooth transitions and hover effects
+
+### ScoreCard (NEW)
+- **Square layout** - 1:1 aspect ratio cards
+- **Label** - Descriptive text (e.g., "Skor Tertinggi", "Skor Target")
+- **Large score display** - 48px bold numbers in blue (#109bfe)
+- **Centered content** - Label and score centered vertically and horizontally
+- **Responsive design** - Adapts to mobile screens (40px scores)
+- Used in 2-column grid on Stats page
 
 ### Icon
 - Wrapper for Flaticon Uicons

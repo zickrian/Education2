@@ -4,50 +4,43 @@ import { colors, spacing, borderRadius, shadows, typography } from '../theme/tok
 
 const Card = styled.div`
   background: ${colors.background.cardDefault};
-  border-radius: ${borderRadius.xl};
+  border-radius: ${borderRadius.card};
   padding: ${spacing.xl};
-  box-shadow: ${shadows.sm};
+  box-shadow: ${shadows.cardElevation};
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: ${spacing.md};
-  aspect-ratio: 1 / 1;
-  min-height: 150px;
+  aspect-ratio: 1;
   
   @media (max-width: 428px) {
     padding: ${spacing.lg};
-    min-height: 140px;
   }
 `;
 
-const Label = styled.div`
-  font-size: 14px;
+const Label = styled.h3`
+  font-size: 16px;
   font-weight: ${typography.fontWeight.semibold};
   color: ${colors.neutrals.mediumGray};
   font-family: ${typography.fontFamily.primary};
   text-align: center;
-  line-height: 1.3;
+  margin: 0;
   
   @media (max-width: 428px) {
-    font-size: 13px;
+    font-size: 14px;
   }
 `;
 
 const Score = styled.div`
   font-size: 48px;
   font-weight: ${typography.fontWeight.extrabold};
-  color: ${colors.neutrals.darkGray};
+  color: ${colors.primary.teal};
   font-family: ${typography.fontFamily.primary};
   line-height: 1;
-  letter-spacing: -0.02em;
   
   @media (max-width: 428px) {
-    font-size: 42px;
-  }
-  
-  @media (max-width: 375px) {
-    font-size: 38px;
+    font-size: 40px;
   }
 `;
 

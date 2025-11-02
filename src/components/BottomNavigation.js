@@ -65,9 +65,9 @@ export const BottomNavigation = ({
   const [active, setActive] = useState(activeIndex);
   
   const navItems = [
-    { id: 'settings', icon: 'settings', label: 'Settings', path: '/settings' },
+    { id: 'home', icon: 'home', label: 'Home', path: '/' },
     { id: 'stats', icon: 'target', label: 'Stats', path: '/stats' },
-    { id: 'soal', icon: 'topics', label: 'Soal', path: '/soal' }
+    { id: 'settings', icon: 'settings', label: 'Settings', path: '/settings' }
   ];
   
   const handleClick = (index) => {
